@@ -1,5 +1,6 @@
-debian-8.2.0-i386
-root:qwer
+OS: debian-8.2.0-i386
+
+SSH: root:qwer
 
 |Name|IP|Service|Developer|
 |---|---|---|---|
