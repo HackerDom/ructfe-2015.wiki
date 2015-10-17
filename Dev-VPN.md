@@ -3,7 +3,7 @@ https://github.com/HackerDom/ructfe-2015/tree/master/infrastructure/vpn/dev/clie
 ### Распределение конфигов
 | № | Кто взял |
 |---|---|
-| 1 |   |
+| 1 | dimmo |
 | 2 |   |
 | 3 |   |
 | 4 |   |
