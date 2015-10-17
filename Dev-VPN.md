@@ -4,7 +4,7 @@ https://github.com/HackerDom/ructfe-2015/tree/master/infrastructure/vpn/dev/clie
 | № | Кто взял |
 |---|---|
 | 1 | dimmo |
-| 2 |   |
+| 2 | crassirostris  |
 | 3 |   |
 | 4 |   |
 | 5 |   |
