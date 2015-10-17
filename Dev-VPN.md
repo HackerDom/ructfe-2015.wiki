@@ -1,4 +1,4 @@
-https://github.com/HackerDom/ructfe-2015/tree/master/infrastructure/vpn/dev/client/bundles
+Конфиги лежат [тут](https://github.com/HackerDom/ructfe-2015/tree/master/infrastructure/vpn/dev/client/bundles)
 
 ### Распределение конфигов
 | № | Кто взял |
