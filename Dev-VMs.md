@@ -1,5 +1,5 @@
 ### Виртуалки
-Доступны внутри Dev-VPN
+Доступны внутри [Dev VPN](https://github.com/HackerDom/ructfe-2015/wiki/Dev-VPN)
 
 OS: debian-8.2.0-i386
 
