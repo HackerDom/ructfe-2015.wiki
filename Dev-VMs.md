@@ -1,3 +1,4 @@
+## Виртуалки
 OS: debian-8.2.0-i386
 
 SSH: root:qwer
@@ -14,3 +15,5 @@ SSH: root:qwer
 |dev08|10.70.0.208|  |  |
 |dev09|10.70.0.209|  |  |
 
+## Управление виртуалками
+http://10.8.0.1/ (admin:WhwSwlxuMghNc0NoF998)
