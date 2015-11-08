@@ -1,6 +1,6 @@
-|Name | Description|
-|---|---|
-|@fol |Main|IP (game network)|
+|Name | Description| IP (game network)|
+|---|---|---|
+|@fol |Main|
 |ructf-srv01g.ructf.yandex.net |VPN for developers. VirtualBox|10.10.10.1|
 |ructf-srv02g.ructf.yandex.net |Checksystem|10.10.10.2|
 |ructf-srv03g.ructf.yandex.net |Checksystem|10.10.10.3|
