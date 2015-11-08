@@ -7,7 +7,7 @@ SSH: root:qwer
 
 |Name|IP|Service|Developer|
 |---|---|---|---|
-|dev01|10.70.0.201|  |  |
+|dev01|10.70.0.201|  | ld86 |
 |dev02|10.70.0.202| antiterror | crassirostris |
 |dev03|10.70.0.203|  |  |
 |dev04|10.70.0.204|  |  |
