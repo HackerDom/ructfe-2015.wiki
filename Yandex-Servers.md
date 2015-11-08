@@ -2,11 +2,11 @@
 |---|---|
 |@fol |Main|
 |ructf-srv01g.ructf.yandex.net |VPN for developers. VirtualBox|
-|ructf-srv02g.ructf.yandex.net ||
-|ructf-srv03g.ructf.yandex.net ||
-|ructf-srv04g.ructf.yandex.net ||
-|ructf-srv05g.ructf.yandex.net ||
-|ructf-srv06g.ructf.yandex.net ||
+|ructf-srv02g.ructf.yandex.net |Checksystem|
+|ructf-srv03g.ructf.yandex.net |Checksystem|
+|ructf-srv04g.ructf.yandex.net |Checksystem|
+|ructf-srv05g.ructf.yandex.net |Checksystem|
+|ructf-srv06g.ructf.yandex.net |Checksystem|
 |ructf-srv07g.ructf.yandex.net ||
 |ructf-srv08g.ructf.yandex.net |Router. VPN for teams|
 |@sas |Backup|
