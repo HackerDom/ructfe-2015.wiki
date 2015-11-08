@@ -10,7 +10,7 @@ SSH: root:qwer
 |dev01|10.70.0.201|  | ld86 |
 |dev02|10.70.0.202| antiterror | crassirostris |
 |dev03|10.70.0.203| electro | kost |
-|dev04|10.70.0.204|  |  |
+|dev04|10.70.0.204|  |  pahaz |
 |dev05|10.70.0.205|  | polina |
 |dev06|10.70.0.206|  |  |
 |dev07|10.70.0.207|  MoL| m_messiah |
