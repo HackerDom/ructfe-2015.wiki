@@ -1,15 +1,15 @@
 |Name | Description|
 |---|---|
-|@fol | |
-|ructf-srv01g.ructf.yandex.net ||
+|@fol |Main|
+|ructf-srv01g.ructf.yandex.net |VPN for developers. VirtualBox|
 |ructf-srv02g.ructf.yandex.net ||
 |ructf-srv03g.ructf.yandex.net ||
 |ructf-srv04g.ructf.yandex.net ||
 |ructf-srv05g.ructf.yandex.net ||
 |ructf-srv06g.ructf.yandex.net ||
 |ructf-srv07g.ructf.yandex.net ||
-|ructf-srv08g.ructf.yandex.net ||
-|@sas ||
+|ructf-srv08g.ructf.yandex.net |Router. VPN for teams|
+|@sas |Backup|
 |ructf-srv01h.ructf.yandex.net ||
 |ructf-srv02h.ructf.yandex.net ||
 |ructf-srv03h.ructf.yandex.net ||
@@ -17,4 +17,4 @@
 |ructf-srv05h.ructf.yandex.net ||
 |ructf-srv06h.ructf.yandex.net ||
 |ructf-srv07h.ructf.yandex.net ||
-|ructf-srv08h.ructf.yandex.net || 
+|ructf-srv08h.ructf.yandex.net |Router. VPN for teams| 
