@@ -1,20 +1,20 @@
 |Name | Description|
 |---|---|
-|@fol |Main|
-|ructf-srv01g.ructf.yandex.net |VPN for developers. VirtualBox|
-|ructf-srv02g.ructf.yandex.net |Checksystem|
-|ructf-srv03g.ructf.yandex.net |Checksystem|
-|ructf-srv04g.ructf.yandex.net |Checksystem|
-|ructf-srv05g.ructf.yandex.net |Checksystem|
-|ructf-srv06g.ructf.yandex.net |Checksystem|
-|ructf-srv07g.ructf.yandex.net ||
-|ructf-srv08g.ructf.yandex.net |Router. VPN for teams|
+|@fol |Main|IP (game network)|
+|ructf-srv01g.ructf.yandex.net |VPN for developers. VirtualBox|10.10.10.1|
+|ructf-srv02g.ructf.yandex.net |Checksystem|10.10.10.2|
+|ructf-srv03g.ructf.yandex.net |Checksystem|10.10.10.3|
+|ructf-srv04g.ructf.yandex.net |Checksystem|10.10.10.4|
+|ructf-srv05g.ructf.yandex.net |Checksystem|10.10.10.5|
+|ructf-srv06g.ructf.yandex.net |Checksystem|10.10.10.6|
+|ructf-srv07g.ructf.yandex.net ||10.10.10.7|
+|ructf-srv08g.ructf.yandex.net |Router. VPN for teams|10.10.10.8|
 |@sas |Backup|
-|ructf-srv01h.ructf.yandex.net ||
-|ructf-srv02h.ructf.yandex.net ||
-|ructf-srv03h.ructf.yandex.net ||
-|ructf-srv04h.ructf.yandex.net ||
-|ructf-srv05h.ructf.yandex.net ||
-|ructf-srv06h.ructf.yandex.net ||
-|ructf-srv07h.ructf.yandex.net ||
-|ructf-srv08h.ructf.yandex.net |Router. VPN for teams| 
+|ructf-srv01h.ructf.yandex.net ||10.10.10.1|
+|ructf-srv02h.ructf.yandex.net ||10.10.10.2|
+|ructf-srv03h.ructf.yandex.net ||10.10.10.3|
+|ructf-srv04h.ructf.yandex.net ||10.10.10.4|
+|ructf-srv05h.ructf.yandex.net ||10.10.10.5|
+|ructf-srv06h.ructf.yandex.net ||10.10.10.6|
+|ructf-srv07h.ructf.yandex.net ||10.10.10.7|
+|ructf-srv08h.ructf.yandex.net |Router. VPN for teams|10.10.10.8|
