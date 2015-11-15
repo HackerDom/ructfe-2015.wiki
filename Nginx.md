@@ -1,7 +1,7 @@
 Главный Nginx работает следующим образом:
 
 0. Файлы сервиса лежат в `/home/service-name/`
-1. `http://service-name.teamN.e.ructf.org/` с помощью обратного прокси отправляет запросы на 127.0.0.1:<service-port>
+1. `http://service-name.teamN.e.ructf.org/` с помощью обратного прокси отправляет запросы на 127.0.0.1:service-port
 2. `http://*.teamN.e.ructf.org/static/*` отдаёт файлы из `/home/static/`
 Там лежит общая статика, используйте её в своих сервисах, имена файлов можно посмотреть в [[https://github.com/HackerDom/ructfe-2015/tree/master/static]].
 Пример использования:
