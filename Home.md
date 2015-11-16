@@ -4,3 +4,4 @@ RuCTFE 2015
 
 [Nginx](https://github.com/HackerDom/ructfe-2015/wiki/Nginx)
 
+Тестовый Checksystem: http://10.10.10.3:8080/ (админка: /admin, root:LjdjkmysqCbybqRhjkbr)
