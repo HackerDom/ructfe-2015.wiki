@@ -4,6 +4,4 @@
 |10.10.10.7|g7|VMs net: 10.71.0.0/24|
 |   |h7|VMs net: 10.72.0.0/24|
 
-Login: admin
-
-Password: WhwSwlxuMghNc0NoF998
+admin:WhwSwlxuMghNc0NoF998
