@@ -6,5 +6,5 @@ https://github.com/HackerDom/ructfe-2015/tree/master/infrastructure/vpn/prod/cli
 |---|---|
 |496| |
 |497| |
-|498| |
+|498| Кост |
 |499| |
