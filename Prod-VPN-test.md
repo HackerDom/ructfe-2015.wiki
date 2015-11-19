@@ -7,7 +7,7 @@ https://github.com/HackerDom/ructfe-2015/tree/master/infrastructure/vpn/prod/cli
 |500| |
 |501| |
 |502| |
-|503| |
+|503| Кост |
 |504| |
 |505| |
 |506| |
