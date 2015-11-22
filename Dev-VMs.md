@@ -16,6 +16,3 @@ SSH: root:qwer
 |dev07|10.70.0.207|*.dev207.e.ructf.org|  MoL| m_messiah |
 |dev08|10.70.0.208|*.dev208.e.ructf.org|  |  |
 |dev09|10.70.0.209|*.dev209.e.ructf.org|  |  |
-
-### Управление виртуалками
-http://10.8.0.1/ (admin:WhwSwlxuMghNc0NoF998)
