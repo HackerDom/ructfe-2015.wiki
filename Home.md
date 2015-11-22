@@ -5,7 +5,7 @@ RuCTFE 2015
 [Nginx](https://github.com/HackerDom/ructfe-2015/wiki/Nginx)
 
 Checksystem:
-* URL внутренний (доступен в VPN): http://score-int.e.ructf.org/ (админка: /admin, root:LjdjkmysqCbybqRhjkbr)
+* URL внутренний (доступен в VPN): http://score-int.e.ructf.org/
 * URL внешний (будет доступен после начала игры через Инет): http://monitor.e.ructf.org/ ( = http://score.e.ructf.org/ )
 
 ## Финальный образ
